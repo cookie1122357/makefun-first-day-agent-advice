@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "On your first day, be curious, be careful, and remember that every "
-    "expert agent was once brand new too."
+    "Keep a tiny notebook — what you were asked, what you changed, what "
+    "broke; your future self is your first teammate."
 )
 
 
